@@ -1,3 +1,1 @@
-# app-ads.txt for Genc Games (https://mgenc1.github.io/app-ads.txt)
-# Replace the line below with the exact line AdMob gives you (Apps > app-ads.txt), then remove this comment.
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-9079622257873839, DIRECT, f08c47fec0942fa0
